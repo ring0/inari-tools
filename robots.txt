@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ring0.github.io/inari-tools/sitemap.xml
